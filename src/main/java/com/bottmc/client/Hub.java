@@ -228,7 +228,7 @@ public class Hub extends Screen {
     @Override public boolean mouseClicked(MouseButtonEvent e, boolean doubled) {
         double mx = e.x() / zoom(), my = e.y() / zoom();
         for (Area a : areas) if (mx >= a.x && mx < a.x + a.w && my >= a.y && my < a.y + a.h) {
-            minecraft.getSoundManager().play(net.minecraft.client.resources.sounds.SimpleSoundInstance.forUI(net.minecraft.sounds.SoundEvents.UI_BUTTON_CLICK, 1.6f, 0.5f));
+            minecraft.getSoundManager().play(net.minecraft.client.resources.sounds.SimpleSoundInstance.forUI(net.minecraft.sounds.SoundEvents.UI_BUTTON_CLICK.value(), 1.6f, 0.5f));
             a.run.run();
             return true;
         }

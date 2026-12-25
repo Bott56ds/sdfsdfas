@@ -17,7 +17,7 @@ public final class Fx {
         Minecraft c = Minecraft.getInstance();
         if (played != Bott.fxStart) {
             played = Bott.fxStart;
-            var sound = BuiltInRegistries.SOUND_EVENT.wrapAsHolder(SoundEvents.PLAYER_LEVELUP);
+            var sound = SoundEvents.PLAYER_LEVELUP;
             c.getSoundManager().play(SimpleSoundInstance.forUI(sound, 0.9f, 1f));
         }
         int w = g.guiWidth(), h = g.guiHeight(), cx = w / 2, cy = h / 3;
